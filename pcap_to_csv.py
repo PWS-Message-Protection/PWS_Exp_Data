@@ -188,7 +188,7 @@ prevStatus = 'success'
 missedSamples = 1000
 
 while processing:
-	filePath = f'{directory}/ue_mac_nr_{sampleNum}.pcap'
+	filePath = f'{directory}/ue_mac{sampleNum}.pcap'
 	if os.path.exists(filePath):
 		print(f'Processing: {filePath}... ', end='')
 		if prevStatus == 'blank':
